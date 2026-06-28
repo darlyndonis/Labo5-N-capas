@@ -16,7 +16,7 @@ import java.util.UUID;
 public class WizardController {
     private final WizardServiceImpl wizardService;
 
-    // Crear mago
+    // Crear magoo
     @PostMapping
     public ResponseEntity<Wizard> createWizard(
             @RequestBody Wizard wizard){
