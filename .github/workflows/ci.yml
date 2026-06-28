@@ -37,6 +37,10 @@ jobs:
           distribution: 'temurin'
           cache: maven
 
+      - name: Dar permisos al Maven Wrapper
+        working-directory: ./Laboratorio2Hogwart
+        run: chmod +x mvnw
+
       - name: Compilar y ejecutar tests
         working-directory: ./Laboratorio2Hogwart
         env:
